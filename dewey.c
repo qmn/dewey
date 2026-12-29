@@ -49,7 +49,7 @@ int main(int argc, char **argv)
 		{NULL,                      0, NULL,   0}
 	};
 
-	char c;
+	int c;
 	int options_supplied = 0;
 	while ((c = getopt_long(argc, argv, "i:o:s:", longopts, NULL)) != -1) {
 		switch (c) {
